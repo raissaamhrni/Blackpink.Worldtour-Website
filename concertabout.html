@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About BLACKPINK — Jakarta 2025</title>
+  <link rel="icon" href="https://i.pinimg.com/736x/84/7d/83/847d833cb2926aaf93863a5c02c432db.jpg" type="jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink-1: #ff7aa5;
+      --pink-2: #d3679d;
+      --bg: #0b0810;
+      --card: rgba(255,255,255,0.04);
+      --glass: rgba(255,255,255,0.06);
+      color-scheme: dark;
+    }
+    *{box-sizing:border-box; margin:0; padding:0;}
+    body{
+      margin:0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #1a0f1f 0%, #0b0810 70%);
+      color: #fff;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.8;
+      overflow-x:hidden;
+    }
+
+    header{
+      text-align:center;
+      padding:50px 20px 30px 20px;
+      background: linear-gradient(90deg,var(--pink-1), var(--pink-2));
+      clip-path: polygon(0 0,100% 0,100% 80%,0 100%);
+      margin-bottom:40px;
+      box-shadow: 0 8px 40px rgba(255, 85, 170, 0.954);
+    }
+    header h1{
+      margin:0;
+      font-family: 'times new roman', sans-serif;
+      letter-spacing:2px;
+      font-size:35px;
+      color:#000000;
+      text-transform:uppercase;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:0 auto;
+      padding:0 28px;
+    }
+
+    .hero{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      min-height:100vh;
+      gap:28px;
+    }
+
+    .hero .hero-img{
+      width:auto;
+      max-width:100%;
+      height:auto;
+      display:block;
+      margin:0 auto;
+      border-radius:22px;
+      overflow:hidden;
+      box-shadow: 0 16px 60px rgba(0,0,0,0.8), 0 3px 10px rgba(255,77,166,0.1) inset;
+      transform-origin:center center;
+      opacity:0;
+      transform: scale(0.75) translateY(10px);
+      transition:none;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+    }
+
+    .hero .hero-img.pop{
+      animation: popIn 300ms ease-out 1 forwards;
+    }
+
+    @keyframes popIn{
+      0% { opacity: 0; transform: scale(0.6) translateY(12px); }
+      50% { opacity: 1; transform: scale(1.08) translateY(-6px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    .card{
+      width:100%;
+      max-width:1000px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+      border-radius:18px;
+      padding:50px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255,255,255,0.08);
+      font-size:18px;
+    }
+
+    h2{
+      color: var(--pink-1);
+      margin-top:0;
+      font-family:'Bebas Neue', sans-serif;
+      letter-spacing:1px;
+      font-size:36px;
+      text-align:center;
+    }
+    p.lead{
+      font-size:18px;
+      color:#fce0ec;
+      text-align:justify;
+    }
+
+    .meta{
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      justify-content:center;
+      margin-top:16px;
+    }
+    .meta .pill{
+      background:var(--glass);
+      padding:12px 16px;
+      border-radius:999px;
+      font-weight:600;
+      font-size:15px;
+      letter-spacing:0.3px;
+    }
+
+    ul li{ margin:10px 0; color:#ffdfea; font-size:17px; }
+
+    .poster{ display:block; width:100%; margin-top:28px; border-radius:16px; }
+
+    footer{ text-align:center; margin-top:40px; color:#d9bcd0; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>BLACKPINK WORLDTOUR "DEADLINE" — JAKARTA 2025</h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <img id="leadImage" class="hero-img" src="blackpink1.jpeg" alt="BLACKPINK - Jennie, Jisoo, Lisa, Rosé">
+
+      <div class="card">
+        <h2>ABOUT BLACKPINK</h2>
+        <p class="lead">BLACKPINK adalah grup musik wanita asal Korea Selatan yang debut pada tahun 2016 di bawah agensi YG Entertainment. Beranggotakan Jennie, Jisoo, Lisa, dan Rosé, BLACKPINK dikenal karena perpaduan kuat antara pop, hip-hop, dan elemen EDM, serta penampilan panggung yang energik dan berkelas. Mereka berhasil mengukir sejarah dalam industri musik global, menembus pasar internasional, dan tampil di panggung megah seperti Coachella. Musik mereka menggambarkan kepercayaan diri, kebebasan, dan kekuatan perempuan muda di seluruh dunia.</p>
+
+        <div class="meta">
+          <div class="pill">Members: Jennie · Jisoo · Lisa · Rose</div>
+          <div class="pill">Debut: 2016</div>
+          <div class="pill">Genre: K-Pop / Pop / Hip-Hop</div>
+        </div>
+
+        <hr style="border:none; height:1px; background:linear-gradient(90deg, rgba(255,77,166,0.3), transparent); margin:20px 0;">
+
+        <h2>Detail Tur & Tiket</h2>
+        <p>Jakarta, bersiaplah — <strong>BLACKPINK WORLD TOUR "DEADLINE" 2025</strong> akan mengguncang Stadion Utama Gelora Bung Karno pada 1–2 November 2025. Tiket terbagi dalam beberapa kategori dengan presale eksklusif untuk BLINK Membership. Siapkan outfit pink-mu dan jangan lewatkan momen spektakuler ini!</p>
+
+        <ul>
+          <li>Weverse BLINK MEMBERSHIP presale — pembelian terbatas dan eksklusif.</li>
+          <li>Visa/General sale mengikuti jadwal resmi penjualan.</li>
+          <li>Pastikan mengikuti kanal resmi untuk info harga dan kategori terbaru.</li>
+        </ul>
+
+        <img class="poster" src="poster bp.jpeg" alt="Poster BLACKPINK World Tour Deadline Jakarta">
+      </div>
+    </section>
+  
+    <audio hidden autoplay src="bp-stay.mp3" title="Blackpink Concert" style="display: block; margin: auto;"></audio>
+
+    <footer>
+      <p>Untuk pembelian tiket dan informasi resmi, kunjungi Website resmi penyelenggara.</p>
+    </footer>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function(){
+      const img = document.getElementById('leadImage');
+      function triggerPop(){ setTimeout(()=> img.classList.add('pop'), 600); }
+      if(img.complete) triggerPop(); else img.addEventListener('load', triggerPop);
+    });
+  </script>
+</body>
+</html>
